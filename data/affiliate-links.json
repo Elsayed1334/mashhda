@@ -12,6 +12,14 @@
       "sub": "اشتراك",
       "default_url": ""
     },
+    "starzplay": {
+      "label": "STARZPLAY",
+      "sub": "اشتراك · السعودية",
+      "default_url": "https://clk.omgt7.com/?PID=56121&AID=2363719",
+      "always": true,
+      "subid": true,
+      "geo": "SA"
+    },
     "prime": {
       "label": "Amazon Prime Video",
       "sub": "اشتراك",

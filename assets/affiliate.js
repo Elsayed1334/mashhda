@@ -16,7 +16,7 @@
   var slug = (location.pathname.split('/').pop() || '').replace(/\.html?$/i, '');
   if (!slug) return;
 
-  var ORDER = ['shahid', 'prime'];
+  var ORDER = ['shahid', 'starzplay', 'prime'];
 
   function txt(v) { return v == null ? '' : String(v); }
 
@@ -52,12 +52,18 @@
       var key = ORDER[i];
       var p = programs[key];
       if (!p) continue;
-      var own = txt(perWork[key]).trim();
+      var hasOwn = Object.prototype.hasOwnProperty.call(perWork, key);
+      var own = hasOwn ? txt(perWork[key]).trim() : '';
+      /* مفتاح مكتوب بقيمة فاضية = إخفاء كامل للزرار على العمل ده */
+      if (hasOwn && !own) continue;
       var url = own || txt(p.default_url).trim();
       if (!url) continue;
       /* رابط عام (default_url) مايظهرش على صفحة بتقول «مش متاح على منصات الاشتراك»
-         إلا لو العمل نفسه له لينك مكتوب صريح في الملف. */
-      if (!own && !watch) continue;
+         إلا لو البرنامج معلَّم always (عروض اشتراك عامة) أو العمل له لينك صريح. */
+      if (!own && !watch && p.always !== true) continue;
+      if (p.subid === true && url.indexOf('subid=') === -1) {
+        url += (url.indexOf('?') === -1 ? '?' : '&') + 'subid=' + encodeURIComponent(slug);
+      }
       plan.push({ key: key, p: p, url: url });
     }
     if (!plan.length) return;
