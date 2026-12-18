@@ -44,7 +44,8 @@
     var perWork = (cfg.works && cfg.works[slug]) || {};
 
     var watch = document.querySelector('.watch');
-    var anchor = watch;
+    var naEl = document.querySelector('.na');
+    var naDone = false;
     var created = false;
 
     var plan = [];
@@ -58,9 +59,19 @@
       if (hasOwn && !own) continue;
       var url = own || txt(p.default_url).trim();
       if (!url) continue;
-      /* رابط عام (default_url) مايظهرش على صفحة بتقول «مش متاح على منصات الاشتراك»
-         إلا لو البرنامج معلَّم always (عروض اشتراك عامة) أو العمل له لينك صريح. */
-      if (!own && !watch && p.always !== true) continue;
+      /* رابط عام (default_url) مايظهرش على صفحة بتقول «مش متاح على منصات الاشتراك».
+         بدل الزرار بنحط سطر صغير لو البرنامج له na_note. */
+      if (!own && !watch) {
+        if (p.na_note && naEl && !naDone) {
+          var nn = document.createElement('p');
+          nn.className = 'jwlink aff-na-note';
+          nn.setAttribute('data-aff-na', key);
+          nn.textContent = txt(p.na_note);
+          naEl.insertAdjacentElement('afterend', nn);
+          naDone = true;
+        }
+        continue;
+      }
       if (p.subid === true && url.indexOf('subid=') === -1) {
         url += (url.indexOf('?') === -1 ? '?' : '&') + 'subid=' + encodeURIComponent(slug);
       }

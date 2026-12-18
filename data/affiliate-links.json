@@ -16,9 +16,9 @@
       "label": "STARZPLAY",
       "sub": "اشتراك · السعودية",
       "default_url": "https://clk.omgt7.com/?PID=56121&AID=2363719",
-      "always": true,
       "subid": true,
-      "geo": "SA"
+      "geo": "SA",
+      "na_note": "مش متاح على STARZPLAY في السعودية حاليًا."
     },
     "prime": {
       "label": "Amazon Prime Video",
