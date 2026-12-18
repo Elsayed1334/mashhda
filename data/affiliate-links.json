@@ -1,0 +1,102 @@
+{
+  "_note": "كل روابط العمولة هنا. عدّل الملف ده بس من غير ما تلمس كود. أي قيمة فاضية = الزرار مايظهرش. works[slug] بيلغي programs[key].default_url لنفس العمل.",
+  "_how": {
+    "shahid": "حط لينك العمولة الكامل لشاهد (من FlexOffers أو Optimise). لو عندك لينك لكل عمل حطه في works[slug].shahid، ولو لينك عام واحد حطه في programs.shahid.default_url.",
+    "prime": "حط لينك أمازون بالـtag بتاعك. الأفضل لينك لصفحة Prime: https://www.amazon.sa/prime?tag=YOURTAG (عمولة Prime = ٣٠ ريال لكل اشتراك)."
+  },
+  "disclosure": "بعض اللينكات هنا روابط عمولة: كشريك في برنامج أمازون بنكسب من المشتريات المؤهلة (As an Amazon Associate I earn from qualifying purchases)، وكذلك من اشتراكات شاهد — والسعر اللي بتدفعه مايتغيرش.",
+  "programs": {
+    "shahid": {
+      "label": "شاهد VIP",
+      "sub": "اشتراك",
+      "default_url": ""
+    },
+    "prime": {
+      "label": "Amazon Prime Video",
+      "sub": "اشتراك",
+      "default_url": ""
+    }
+  },
+  "works": {
+    "breaking-bad": {
+      "shahid": "",
+      "prime": ""
+    },
+    "chernobyl": {
+      "shahid": "",
+      "prime": ""
+    },
+    "dune-part-two": {
+      "shahid": "",
+      "prime": ""
+    },
+    "game-of-thrones": {
+      "shahid": "",
+      "prime": ""
+    },
+    "gladiator": {
+      "shahid": "",
+      "prime": ""
+    },
+    "inception": {
+      "shahid": "",
+      "prime": ""
+    },
+    "interstellar": {
+      "shahid": "",
+      "prime": ""
+    },
+    "mad-max-fury-road": {
+      "shahid": "",
+      "prime": ""
+    },
+    "money-heist": {
+      "shahid": "",
+      "prime": ""
+    },
+    "oppenheimer": {
+      "shahid": "",
+      "prime": ""
+    },
+    "parasite": {
+      "shahid": "",
+      "prime": ""
+    },
+    "peaky-blinders": {
+      "shahid": "",
+      "prime": ""
+    },
+    "pulp-fiction": {
+      "shahid": "",
+      "prime": ""
+    },
+    "spirited-away": {
+      "shahid": "",
+      "prime": ""
+    },
+    "squid-game": {
+      "shahid": "",
+      "prime": ""
+    },
+    "stranger-things": {
+      "shahid": "",
+      "prime": ""
+    },
+    "the-dark-knight": {
+      "shahid": "",
+      "prime": ""
+    },
+    "the-godfather": {
+      "shahid": "",
+      "prime": ""
+    },
+    "the-last-of-us": {
+      "shahid": "",
+      "prime": ""
+    },
+    "the-shawshank-redemption": {
+      "shahid": "",
+      "prime": ""
+    }
+  }
+}
