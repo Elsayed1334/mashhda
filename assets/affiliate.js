@@ -98,8 +98,10 @@
       });
     }
 
+    /* الإفصاح الثابت بقى في فوتر الموقع. السطر ده اختياري تحت الأزرار
+       وبيشتغل بس لو disclosure_in_page = true في ملف اللينكات. */
     var note = txt(cfg.disclosure).trim();
-    if (note) {
+    if (note && cfg.disclosure_in_page === true) {
       var p2 = document.createElement('p');
       p2.className = 'jwlink aff-note';
       p2.setAttribute('data-aff-note', '1');

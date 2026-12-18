@@ -2,7 +2,8 @@
   "_note": "كل روابط العمولة هنا. عدّل الملف ده بس من غير ما تلمس كود. أي قيمة فاضية = الزرار مايظهرش. works[slug] بيلغي programs[key].default_url لنفس العمل.",
   "_how": {
     "shahid": "حط لينك العمولة الكامل لشاهد (من FlexOffers أو Optimise). لو عندك لينك لكل عمل حطه في works[slug].shahid، ولو لينك عام واحد حطه في programs.shahid.default_url.",
-    "prime": "حط لينك أمازون بالـtag بتاعك. الأفضل لينك لصفحة Prime: https://www.amazon.sa/prime?tag=YOURTAG (عمولة Prime = ٣٠ ريال لكل اشتراك)."
+    "prime": "حط لينك أمازون بالـtag بتاعك. الأفضل لينك لصفحة Prime: https://www.amazon.sa/prime?tag=YOURTAG (عمولة Prime = ٣٠ ريال لكل اشتراك).",
+    "disclosure": "الإفصاح الثابت بقى في فوتر الموقع (سطر ثابت في كل الصفحات). لو عايز سطر إضافي تحت الأزرار كمان، خلي disclosure_in_page = true."
   },
   "disclosure": "بعض اللينكات هنا روابط عمولة: كشريك في برنامج أمازون بنكسب من المشتريات المؤهلة (As an Amazon Associate I earn from qualifying purchases)، وكذلك من اشتراكات شاهد — والسعر اللي بتدفعه مايتغيرش.",
   "programs": {
@@ -98,5 +99,6 @@
       "shahid": "",
       "prime": ""
     }
-  }
+  },
+  "disclosure_in_page": false
 }
