@@ -371,3 +371,10 @@ footer{background:linear-gradient(180deg,rgba(12,12,17,0),#0A0A0F 40%)}
   .nav a,.head-cta,.gchip,.more{min-height:44px;display:inline-flex;align-items:center}
   .hero-badge{font-size:.75rem}
 }
+
+/* ---------- تريلر مضمَّن ---------- */
+.tframe{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;
+  border:1px solid var(--line-soft);box-shadow:var(--shadow-m,0 26px 56px -34px #000)}
+.tframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.na-trailer{padding:14px 16px;border:1px dashed var(--line-soft);border-radius:12px;color:var(--muted);background:rgba(255,255,255,.02)}
+@media(max-width:760px){.tframe{border-radius:12px}}
