@@ -378,3 +378,12 @@ footer{background:linear-gradient(180deg,rgba(12,12,17,0),#0A0A0F 40%)}
 .tframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
 .na-trailer{padding:14px 16px;border:1px dashed var(--line-soft);border-radius:12px;color:var(--muted);background:rgba(255,255,255,.02)}
 @media(max-width:760px){.tframe{border-radius:12px}}
+
+/* ---------- ملخص الفيلم (فيديو من إنتاج مشهد) ---------- */
+.filmvid{margin:6px 0 26px;padding:16px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,rgba(227,181,76,.06),rgba(255,255,255,.015))}
+.fv-h{display:flex;flex-direction:column;gap:3px;margin-bottom:12px}
+.fv-h strong{color:var(--gold-hi);font-size:1.02rem}
+.fv-h small{color:var(--muted);font-size:.82rem}
+.filmvid video{width:100%;aspect-ratio:16/9;border-radius:14px;background:#000;display:block}
+.fv-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:12px}
+.fv-note{color:var(--muted-2);font-size:.78rem;line-height:1.6}
