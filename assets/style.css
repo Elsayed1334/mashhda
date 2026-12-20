@@ -391,6 +391,6 @@ footer{background:linear-gradient(180deg,rgba(12,12,17,0),#0A0A0F 40%)}
 /* هيرو بصورة عريضة: الصورة تملأ العرض بالكامل من غير قص */
 .brand-banner.wide{padding:0}
 .brand-banner.wide .bb-in{max-width:100%;border-radius:0;box-shadow:none}
-.brand-banner.wide .bb-in img{width:100%;height:auto;display:block}
+.brand-banner.wide .bb-in img{width:100%;height:auto;max-height:none;display:block}
 .brand-banner.wide::after{background:linear-gradient(180deg,rgba(6,6,8,.35) 0%,rgba(6,6,8,0) 30%,rgba(6,6,8,0) 70%,rgba(6,6,8,.55) 100%)}
 @media(max-width:760px){.brand-banner.wide .bb-in{border-radius:0}}
