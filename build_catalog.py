@@ -95,7 +95,7 @@ def main():
         if not e['w']:
             e['w'] = prev.get('w', [])
         if not e['r']:
-            e['r'] = prev.get('r', 0)
+            e['r'] = prev.get('r') or 0
         if not e['v']:
             e['v'] = prev.get('v', '')
         if not e['e']:
