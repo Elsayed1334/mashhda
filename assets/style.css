@@ -81,7 +81,7 @@ a{color:inherit;text-decoration:none}
 .p-rule{position:absolute;top:24%;inset-inline-end:24px;width:1px;height:36%;background:linear-gradient(180deg,transparent,rgba(201,162,74,.55),transparent);z-index:0}
 .p-type{font-family:'Cinzel',serif;font-size:.55rem;letter-spacing:.28em;color:var(--gold);text-transform:uppercase}
 .p-title{font-size:1.18rem;font-weight:800;line-height:1.3;letter-spacing:-.3px;text-shadow:0 2px 18px rgba(0,0,0,.7)}
-.p-en{font-family:'Cinzel',serif;font-size:.55rem;letter-spacing:.16em;color:var(--gold-hi);opacity:.8;text-transform:uppercase;margin-top:6px}
+.p-en{font-family:'Cinzel',serif;font-size:.55rem;letter-spacing:.16em;color:var(--gold-hi);opacity:.8;text-transform:uppercase;margin-top:6px;direction:ltr;unicode-bidi:isolate;text-align:right}
 .p-year{font-size:.72rem;color:var(--muted);display:flex;justify-content:space-between;align-items:center;margin-top:8px}
 .p-year b{color:var(--gold-hi);font-size:.8rem}
 .card:hover .poster{transform:translateY(-7px);border-color:var(--gold);box-shadow:0 30px 60px -30px rgba(201,162,74,.55)}
