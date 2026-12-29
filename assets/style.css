@@ -418,3 +418,5 @@ footer{background:linear-gradient(180deg,rgba(12,12,17,0),#0A0A0F 40%)}
 .fav-empty h2{margin:12px 0 8px}
 .fav-empty p{color:var(--muted,#9aa7b3);line-height:1.9;margin:0 0 18px}
 @media (max-width:560px){.fav-btn{width:44px;height:44px;font-size:21px}.fav-grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}}
+.f-brand .brand-logo{height:40px;width:auto;max-width:200px}
+@media (max-width:560px){.f-brand .brand-logo{height:32px;width:auto;max-width:160px}}
