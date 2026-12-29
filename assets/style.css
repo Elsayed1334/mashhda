@@ -23,8 +23,8 @@ a{color:inherit;text-decoration:none}
 .head-in{display:flex;align-items:center;gap:26px;height:74px}
 .brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
 .brand-ar{font-weight:800;font-size:1.6rem;letter-spacing:-.5px;color:var(--gold-hi);line-height:1}
-.brand-logo{height:42px;width:133px;object-fit:contain;object-position:right center;display:block;filter:drop-shadow(0 2px 14px rgba(245,197,66,.25))}
-@media (max-width:560px){.brand-logo{height:34px;width:108px}}
+.brand-logo{height:64px;width:auto;max-width:260px;object-fit:contain;object-position:right center;display:block;filter:drop-shadow(0 2px 14px rgba(245,197,66,.25))}
+@media (max-width:560px){.brand-logo{height:56px;width:auto;max-width:210px}}
 .brand-en{font-family:'Cinzel',serif;font-size:.6rem;letter-spacing:.34em;color:var(--gold);opacity:.85}
 .nav{display:flex;gap:22px;margin-inline-start:auto;font-size:.95rem;color:var(--muted)}
 .nav a{transition:color .25s;position:relative;padding:4px 0}
