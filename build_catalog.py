@@ -110,6 +110,9 @@ def main():
     fresh.sort(key=lambda d: (-d['r'], d['y'], d['s']))
     data = known + fresh
     body = json.dumps(data, ensure_ascii=False)
+    # the intro line's work count is generated from the catalog, never typed by hand
+    page = re.sub(r'[\d\u0660-\u0669]+(\s*)عمل في الدليل',
+                  '%d\\1عمل في الدليل' % len(data), page, count=1)
     open(BROWSE, 'w', encoding='utf-8').write(page[:m.start(2)] + body + page[m.end(2):])
 
     if os.path.exists(KEEP):
