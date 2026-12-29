@@ -396,5 +396,5 @@ footer{background:linear-gradient(180deg,rgba(12,12,17,0),#0A0A0F 40%)}
 .brand-banner.wide::after{background:linear-gradient(180deg,rgba(6,6,8,.35) 0%,rgba(6,6,8,0) 30%,rgba(6,6,8,0) 70%,rgba(6,6,8,.55) 100%)}
 @media(max-width:760px){.brand-banner.wide .bb-in{border-radius:0}}
 .top-banner{display:block;line-height:0;background:#07070a}
-.top-banner img{display:block;width:100%;height:auto;max-height:38vh;object-fit:cover;object-position:center 42%}
-@media (max-width:560px){.top-banner img{max-height:35vh;object-fit:cover;object-position:center}}
+.top-banner img{display:block;width:100%;height:auto}
+@media (max-width:767px){.top-banner img{max-height:35vh;object-fit:cover;object-position:center top}}
