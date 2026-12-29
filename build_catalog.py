@@ -113,6 +113,10 @@ def main():
     # the intro line's work count is generated from the catalog, never typed by hand
     page = re.sub(r'[\d\u0660-\u0669]+(\s*)عمل في الدليل',
                   '%d\\1عمل في الدليل' % len(data), page, count=1)
+    # the count edit can change the page length, so re-find the block before slicing
+    m = re.search(r'(<script id="cat-data" type="application/json">)(.*?)(</script>)', page, re.S)
+    if not m:
+        raise SystemExit('catalog block lost after the count edit')
     open(BROWSE, 'w', encoding='utf-8').write(page[:m.start(2)] + body + page[m.end(2):])
 
     if os.path.exists(KEEP):
