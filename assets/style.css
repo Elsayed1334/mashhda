@@ -395,6 +395,9 @@ footer{background:linear-gradient(180deg,rgba(12,12,17,0),#0A0A0F 40%)}
 .brand-banner.wide .bb-in img{width:100%;height:auto;max-height:none;display:block}
 .brand-banner.wide::after{background:linear-gradient(180deg,rgba(6,6,8,.35) 0%,rgba(6,6,8,0) 30%,rgba(6,6,8,0) 70%,rgba(6,6,8,.55) 100%)}
 @media(max-width:760px){.brand-banner.wide .bb-in{border-radius:0}}
-.top-banner{display:block;line-height:0;background:#07070a}
+.top-banner{position:relative;display:block;line-height:0;background:#07070a}
 .top-banner img{display:block;width:100%;height:auto}
+.tb-home{display:block}
+.tb-hot{display:none}
+@media (min-width:768px){.tb-hot{display:block;position:absolute;inset:0;pointer-events:none}.tb-a{position:absolute;pointer-events:auto;display:block;background:transparent;border:0;left:calc(var(--l)*1%);top:calc(var(--t)*1%);width:calc(var(--w)*1%);height:calc(var(--h)*1%);min-width:44px;min-height:44px;border-radius:6px;text-decoration:none}.tb-a:focus-visible{outline:2px solid #f5c542;outline-offset:2px}}
 @media (max-width:767px){.top-banner img{max-height:35vh;object-fit:cover;object-position:center top}}

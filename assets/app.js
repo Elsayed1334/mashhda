@@ -87,6 +87,7 @@
   var ps=new URLSearchParams(location.search);
   ['q','g','t','y','r','s'].forEach(function(k){ var v=ps.get(k); if(v){ var el2={q:q,g:g,t:t,y:y,r:r,s:s}[k]; if(el2) el2.value=v; } });
   [q,g,t,y,r,s].forEach(function(x){ x.addEventListener(x===q?'input':'change', run); });
+  if(ps.get('focus') && q){ try{ q.focus(); q.scrollIntoView({block:'center'}); }catch(e){} }
   more.addEventListener('click', function(){ paint(false); });
   reset.addEventListener('click', function(){ q.value='';g.value='';t.value='';y.value='';r.value='';s.value=''; run(); });
   run();
