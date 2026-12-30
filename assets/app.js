@@ -92,3 +92,14 @@
   reset.addEventListener('click', function(){ q.value='';g.value='';t.value='';y.value='';r.value='';s.value=''; run(); });
   run();
 })();
+
+/* Telegram channel button in the header (added 30 Dec) */
+(function(){try{
+  var h=document.querySelector('.head-in'); if(!h||h.querySelector('.tg-head')) return;
+  var a=document.createElement('a');
+  a.className='head-cta tg-head'; a.href='https://t.me/Mashhad870'; a.target='_blank'; a.rel='noopener';
+  a.setAttribute('aria-label','قناة مشهد على تليجرام');
+  a.style.cssText='margin-inline-start:0;display:inline-flex;align-items:center;gap:7px';
+  a.innerHTML='<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.4-4.9 8.4-7.6c.4-.3-.1-.5-.6-.2L6.9 13.2 2.3 11.8c-1-.3-1-1 .2-1.5L20.4 3c.8-.3 1.6.2 1.5 1.3z"/></svg>تليجرام';
+  h.appendChild(a);
+}catch(e){}})();
