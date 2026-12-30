@@ -96,7 +96,8 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-a/forrest-gump.mp4",
   "duration_sec": 662.8,
   "embedded_on_page": true,
-  "telegram_sent": false
+  "telegram_sent": true,
+  "video_msg_id": 22
  },
  {
   "slug": "good-will-hunting",
@@ -123,7 +124,8 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-a/inception.mp4",
   "duration_sec": 668.1,
   "embedded_on_page": true,
-  "telegram_sent": false
+  "telegram_sent": true,
+  "video_msg_id": 21
  },
  {
   "slug": "inglourious-basterds",
@@ -141,7 +143,8 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-a/interstellar.mp4",
   "duration_sec": 668.1,
   "embedded_on_page": true,
-  "telegram_sent": false
+  "telegram_sent": true,
+  "video_msg_id": 23
  },
  {
   "slug": "joker",
@@ -150,7 +153,8 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-a/joker.mp4",
   "duration_sec": 681.3,
   "embedded_on_page": true,
-  "telegram_sent": false
+  "telegram_sent": true,
+  "video_msg_id": 31
  },
  {
   "slug": "leon-the-professional-1994",
@@ -195,7 +199,8 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/parasite.mp4",
   "duration_sec": 711.5,
   "embedded_on_page": true,
-  "telegram_sent": false
+  "telegram_sent": true,
+  "video_msg_id": 27
  },
  {
   "slug": "psycho",
@@ -213,7 +218,8 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-a/pulp-fiction.mp4",
   "duration_sec": 646.0,
   "embedded_on_page": true,
-  "telegram_sent": false
+  "telegram_sent": true,
+  "video_msg_id": 24
  },
  {
   "slug": "rear-window",
@@ -285,7 +291,8 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-a/the-dark-knight.mp4",
   "duration_sec": 630.6,
   "embedded_on_page": true,
-  "telegram_sent": false
+  "telegram_sent": true,
+  "video_msg_id": 25
  },
  {
   "slug": "the-departed",
@@ -303,7 +310,8 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-godfather.mp4",
   "duration_sec": 669.1,
   "embedded_on_page": true,
-  "telegram_sent": false
+  "telegram_sent": true,
+  "video_msg_id": 28
  },
  {
   "slug": "the-godfather-part-ii",
@@ -375,7 +383,8 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-a/the-matrix.mp4",
   "duration_sec": 701.5,
   "embedded_on_page": true,
-  "telegram_sent": false
+  "telegram_sent": true,
+  "video_msg_id": 26
  },
  {
   "slug": "the-pianist",
@@ -402,7 +411,8 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-shawshank-redemption.mp4",
   "duration_sec": 706.0,
   "embedded_on_page": true,
-  "telegram_sent": false
+  "telegram_sent": true,
+  "video_msg_id": 29
  },
  {
   "slug": "the-shining",
