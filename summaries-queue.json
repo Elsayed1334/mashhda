@@ -6,7 +6,8 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/12-angry-men.mp4",
   "duration_sec": 577.1,
   "embedded_on_page": true,
-  "telegram_sent": false
+  "telegram_sent": true,
+  "video_msg_id": 32
  },
  {
   "slug": "alien",
@@ -15,7 +16,8 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/alien.mp4",
   "duration_sec": 608.5,
   "embedded_on_page": true,
-  "telegram_sent": false
+  "telegram_sent": true,
+  "video_msg_id": 33
  },
  {
   "slug": "apocalypse-now",
@@ -24,7 +26,8 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/apocalypse-now.mp4",
   "duration_sec": 618.3,
   "embedded_on_page": true,
-  "telegram_sent": false
+  "telegram_sent": true,
+  "video_msg_id": 34
  },
  {
   "slug": "back-to-the-future",
