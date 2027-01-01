@@ -5,9 +5,8 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/12-angry-men.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/12-angry-men.mp4",
   "duration_sec": 577.1,
-  "embedded_on_page": true,
-  "telegram_sent": true,
-  "video_msg_id": 32
+  "embedded_on_page": false,
+  "telegram_sent": false
  },
  {
   "slug": "alien",
@@ -15,9 +14,8 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/alien.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/alien.mp4",
   "duration_sec": 608.5,
-  "embedded_on_page": true,
-  "telegram_sent": true,
-  "video_msg_id": 33
+  "embedded_on_page": false,
+  "telegram_sent": false
  },
  {
   "slug": "apocalypse-now",
@@ -25,9 +23,8 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/apocalypse-now.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/apocalypse-now.mp4",
   "duration_sec": 618.3,
-  "embedded_on_page": true,
-  "telegram_sent": true,
-  "video_msg_id": 34
+  "embedded_on_page": false,
+  "telegram_sent": false
  },
  {
   "slug": "back-to-the-future",
@@ -35,7 +32,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/back-to-the-future.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/back-to-the-future.mp4",
   "duration_sec": 662.3,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -44,7 +41,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/braveheart.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/braveheart.mp4",
   "duration_sec": 602.3,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -53,7 +50,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/cinema-paradiso.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/cinema-paradiso.mp4",
   "duration_sec": 628.2,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -62,7 +59,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/citizen-kane.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/citizen-kane.mp4",
   "duration_sec": 617.2,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -71,7 +68,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/city-of-god.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/city-of-god.mp4",
   "duration_sec": 687.5,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -80,7 +77,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/dune-part-two.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/dune-part-two.mp4",
   "duration_sec": 551.7,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -89,7 +86,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/everything-everywhere-all-at-once.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/everything-everywhere-all-at-once.mp4",
   "duration_sec": 614.9,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -99,8 +96,7 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-a/forrest-gump.mp4",
   "duration_sec": 662.8,
   "embedded_on_page": true,
-  "telegram_sent": true,
-  "video_msg_id": 22
+  "telegram_sent": false
  },
  {
   "slug": "good-will-hunting",
@@ -108,7 +104,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/good-will-hunting.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/good-will-hunting.mp4",
   "duration_sec": 629.0,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -117,7 +113,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/goodfellas.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/goodfellas.mp4",
   "duration_sec": 683.4,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -127,8 +123,7 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-a/inception.mp4",
   "duration_sec": 668.1,
   "embedded_on_page": true,
-  "telegram_sent": true,
-  "video_msg_id": 21
+  "telegram_sent": false
  },
  {
   "slug": "inglourious-basterds",
@@ -136,7 +131,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/inglourious-basterds.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/inglourious-basterds.mp4",
   "duration_sec": 604.3,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -146,8 +141,7 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-a/interstellar.mp4",
   "duration_sec": 668.1,
   "embedded_on_page": true,
-  "telegram_sent": true,
-  "video_msg_id": 23
+  "telegram_sent": false
  },
  {
   "slug": "joker",
@@ -156,8 +150,7 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-a/joker.mp4",
   "duration_sec": 681.3,
   "embedded_on_page": true,
-  "telegram_sent": true,
-  "video_msg_id": 31
+  "telegram_sent": false
  },
  {
   "slug": "leon-the-professional-1994",
@@ -165,7 +158,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/leon-the-professional-1994.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/leon-the-professional-1994.mp4",
   "duration_sec": 602.0,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -174,7 +167,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/mad-max-fury-road.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/mad-max-fury-road.mp4",
   "duration_sec": 539.1,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -183,7 +176,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/memento.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/memento.mp4",
   "duration_sec": 618.5,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -192,7 +185,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/no-country-for-old-men.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/no-country-for-old-men.mp4",
   "duration_sec": 687.6,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -202,8 +195,7 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/parasite.mp4",
   "duration_sec": 711.5,
   "embedded_on_page": true,
-  "telegram_sent": true,
-  "video_msg_id": 27
+  "telegram_sent": false
  },
  {
   "slug": "psycho",
@@ -211,7 +203,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/psycho.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/psycho.mp4",
   "duration_sec": 634.2,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -221,8 +213,7 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-a/pulp-fiction.mp4",
   "duration_sec": 646.0,
   "embedded_on_page": true,
-  "telegram_sent": true,
-  "video_msg_id": 24
+  "telegram_sent": false
  },
  {
   "slug": "rear-window",
@@ -230,7 +221,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/rear-window.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/rear-window.mp4",
   "duration_sec": 602.1,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -239,7 +230,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/reservoir-dogs.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/reservoir-dogs.mp4",
   "duration_sec": 604.6,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -248,7 +239,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/schindler-s-list.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/schindler-s-list.mp4",
   "duration_sec": 627.0,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -257,7 +248,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/spirited-away.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/spirited-away.mp4",
   "duration_sec": 645.0,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -266,7 +257,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/taxi-driver.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/taxi-driver.mp4",
   "duration_sec": 623.1,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -275,7 +266,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/terminator-2-judgment-day.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/terminator-2-judgment-day.mp4",
   "duration_sec": 630.5,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -284,7 +275,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-big-lebowski.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-big-lebowski.mp4",
   "duration_sec": 622.1,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -294,8 +285,7 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-a/the-dark-knight.mp4",
   "duration_sec": 630.6,
   "embedded_on_page": true,
-  "telegram_sent": true,
-  "video_msg_id": 25
+  "telegram_sent": false
  },
  {
   "slug": "the-departed",
@@ -303,7 +293,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-departed.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-departed.mp4",
   "duration_sec": 652.1,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -313,8 +303,7 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-godfather.mp4",
   "duration_sec": 669.1,
   "embedded_on_page": true,
-  "telegram_sent": true,
-  "video_msg_id": 28
+  "telegram_sent": false
  },
  {
   "slug": "the-godfather-part-ii",
@@ -322,7 +311,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-godfather-part-ii.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-godfather-part-ii.mp4",
   "duration_sec": 571.2,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -331,7 +320,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-good-the-bad-and-the-ugly.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-good-the-bad-and-the-ugly.mp4",
   "duration_sec": 548.6,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -340,7 +329,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-green-mile.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-green-mile.mp4",
   "duration_sec": 645.5,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -349,7 +338,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-lion-king.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-lion-king.mp4",
   "duration_sec": 679.3,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -358,7 +347,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-lord-of-the-rings-the-fellowship-of-the-ring.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-lord-of-the-rings-the-fellowship-of-the-ring.mp4",
   "duration_sec": 723.1,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -367,7 +356,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-lord-of-the-rings-the-return-of-the-king.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-lord-of-the-rings-the-return-of-the-king.mp4",
   "duration_sec": 684.6,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -376,7 +365,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-lord-of-the-rings-the-two-towers.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-lord-of-the-rings-the-two-towers.mp4",
   "duration_sec": 628.8,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -386,8 +375,7 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-a/the-matrix.mp4",
   "duration_sec": 701.5,
   "embedded_on_page": true,
-  "telegram_sent": true,
-  "video_msg_id": 26
+  "telegram_sent": false
  },
  {
   "slug": "the-pianist",
@@ -395,7 +383,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-pianist.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-pianist.mp4",
   "duration_sec": 660.9,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -404,7 +392,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-prestige.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-prestige.mp4",
   "duration_sec": 638.5,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -414,8 +402,7 @@
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-shawshank-redemption.mp4",
   "duration_sec": 706.0,
   "embedded_on_page": true,
-  "telegram_sent": true,
-  "video_msg_id": 29
+  "telegram_sent": false
  },
  {
   "slug": "the-shining",
@@ -423,7 +410,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-shining.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-shining.mp4",
   "duration_sec": 605.9,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -432,7 +419,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-silence-of-the-lambs.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-silence-of-the-lambs.mp4",
   "duration_sec": 636.4,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -441,7 +428,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-sixth-sense-1999.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-sixth-sense-1999.mp4",
   "duration_sec": 664.7,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -450,7 +437,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-truman-show.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-truman-show.mp4",
   "duration_sec": 604.4,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -459,7 +446,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-usual-suspects.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-usual-suspects.mp4",
   "duration_sec": 652.6,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -468,7 +455,7 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/the-wolf-of-wall-street.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/the-wolf-of-wall-street.mp4",
   "duration_sec": 633.5,
-  "embedded_on_page": true,
+  "embedded_on_page": false,
   "telegram_sent": false
  },
  {
@@ -477,6 +464,33 @@
   "page_url": "https://mashhad.itqan-ifrs.com/work/there-will-be-blood.html",
   "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-v1/there-will-be-blood.mp4",
   "duration_sec": 661.3,
+  "embedded_on_page": false,
+  "telegram_sent": false
+ },
+ {
+  "slug": "jurassic-park",
+  "title_ar": "الحديقة الجوراسية",
+  "page_url": "https://mashhad.itqan-ifrs.com/work/jurassic-park.html",
+  "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-b/jurassic-park.mp4",
+  "duration_sec": 671.4,
+  "embedded_on_page": true,
+  "telegram_sent": false
+ },
+ {
+  "slug": "star-wars-episode-v-the-empire-strikes-back",
+  "title_ar": "حرب النجوم الجزء الخامس: الإمبراطورية تعيد الضربات",
+  "page_url": "https://mashhad.itqan-ifrs.com/work/star-wars-episode-v-the-empire-strikes-back.html",
+  "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-b/star-wars-episode-v-the-empire-strikes-back.mp4",
+  "duration_sec": 686.12,
+  "embedded_on_page": true,
+  "telegram_sent": false
+ },
+ {
+  "slug": "saving-private-ryan-1998",
+  "title_ar": "إنقاذ الجندي رايان",
+  "page_url": "https://mashhad.itqan-ifrs.com/work/saving-private-ryan-1998.html",
+  "video_url": "https://github.com/Elsayed1334/mashhda/releases/download/summaries-b/saving-private-ryan-1998.mp4",
+  "duration_sec": 636.24,
   "embedded_on_page": true,
   "telegram_sent": false
  }
